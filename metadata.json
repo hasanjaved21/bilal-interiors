@@ -1,0 +1,6 @@
+{
+  "name": "Bilal Interiors",
+  "description": "Complete interior design & decoration services providing sophisticated and modern spatial solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

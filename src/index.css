@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Brand Palette: BILAL INTERIOR */
+  --color-ivory: #F7F4EF;       /* Primary Warm Ivory */
+  --color-white-pure: #FFFFFF;  /* Secondary Pure White */
+  --color-charcoal: #171717;    /* Headings & Primary Buttons */
+  --color-champagne: #C4A77D;   /* Champagne Gold Accent */
+  --color-beige: #D8CBB9;       /* Warm Beige Supporting */
+  --color-muted: #5C5750;       /* Readable Warm Charcoal-Gray Body */
+
+  --shadow-soft: 0 12px 36px -16px rgba(23, 23, 23, 0.08);
+  --shadow-elevated: 0 24px 60px -20px rgba(23, 23, 23, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal font-sans antialiased selection:bg-champagne/35 selection:text-charcoal;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-sans text-charcoal;
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2.5 bg-charcoal text-white px-7 py-3.5 text-xs font-medium uppercase tracking-[0.18em] transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer hover:bg-[#2C2C2C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2.5 border border-charcoal/25 text-charcoal px-7 py-3.5 text-xs font-medium uppercase tracking-[0.18em] transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer hover:border-charcoal hover:bg-charcoal hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+  }
+
+  .section-kicker {
+    @apply text-[11px] font-medium uppercase tracking-[0.26em] text-champagne;
+  }
+}
