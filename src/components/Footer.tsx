@@ -1,4 +1,4 @@
-import { Instagram, Facebook, Linkedin, Mail } from 'lucide-react';
+import { Instagram, Facebook, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
 import { emblemLogo, navItems, services } from '../data/siteData';
 
 interface FooterProps {
@@ -11,7 +11,7 @@ export default function Footer({ onNavigate }: FooterProps) {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
           {/* Brand Column */}
-          <div className="lg:col-span-5 space-y-5">
+          <div className="lg:col-span-4 space-y-5">
             <button
               type="button"
               onClick={() => onNavigate('home')}
@@ -59,7 +59,7 @@ export default function Footer({ onNavigate }: FooterProps) {
           </div>
 
           {/* Quick Links */}
-          <div className="lg:col-span-3">
+          <div className="lg:col-span-2">
             <h4 className="font-serif text-base text-white tracking-wide mb-5">Quick Links</h4>
             <ul className="space-y-3">
               {navItems.map((item) => (
@@ -77,7 +77,7 @@ export default function Footer({ onNavigate }: FooterProps) {
           </div>
 
           {/* Services */}
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-2">
             <h4 className="font-serif text-base text-white tracking-wide mb-5">Services</h4>
             <ul className="space-y-3">
               {services.map((service) => (
@@ -91,6 +91,36 @@ export default function Footer({ onNavigate }: FooterProps) {
                   </button>
                 </li>
               ))}
+            </ul>
+          </div>
+
+          {/* Contact Info */}
+          <div className="lg:col-span-4">
+            <h4 className="font-serif text-base text-white tracking-wide mb-5">Contact</h4>
+            <ul className="space-y-4 text-sm text-white/75">
+              <li className="flex items-start gap-3">
+                <MapPin size={16} className="text-champagne shrink-0 mt-1" />
+                <span className="leading-relaxed">
+                  Plot # 5 8/C, Opposite ARS Autos, Saeedabad Baldia Town Karachi
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <Phone size={16} className="text-champagne shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1.5">
+                  <a
+                    href="tel:+923112910568"
+                    className="hover:text-champagne transition-colors"
+                  >
+                    +92 311 2910568
+                  </a>
+                  <a
+                    href="tel:+923462824312"
+                    className="hover:text-champagne transition-colors"
+                  >
+                    0346-2824312
+                  </a>
+                </div>
+              </li>
             </ul>
           </div>
         </div>

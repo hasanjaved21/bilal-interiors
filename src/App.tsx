@@ -10,7 +10,6 @@ import {
   MapPin,
   Phone,
   Mail,
-  Clock,
   Quote,
 } from 'lucide-react';
 import Navbar from './components/Navbar';
@@ -686,15 +685,17 @@ export default function App() {
                       <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-charcoal mb-1">
                         Studio Address
                       </p>
-                      <p className="text-sm text-muted">Available upon appointment confirmation</p>
+                      <p className="text-sm text-muted leading-relaxed">
+                        Plot # 5 8/C, Opposite ARS Autos, Saeedabad Baldia Town Karachi
+                      </p>
                     </div>
                   </li>
                   <li className="flex items-start gap-4">
                     <span className="w-9 h-9 bg-white border border-beige/80 flex items-center justify-center shrink-0">
                       <Phone size={16} className="text-champagne" />
                     </span>
-                    <div>
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-charcoal mb-1">
+                    <div className="flex flex-col gap-1">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-charcoal mb-0.5">
                         Phone
                       </p>
                       <a
@@ -702,6 +703,12 @@ export default function App() {
                         className="text-sm text-charcoal hover:text-champagne transition-colors font-medium"
                       >
                         +92 311 2910568
+                      </a>
+                      <a
+                        href="tel:+923462824312"
+                        className="text-sm text-charcoal hover:text-champagne transition-colors font-medium"
+                      >
+                        0346-2824312
                       </a>
                     </div>
                   </li>
@@ -714,17 +721,6 @@ export default function App() {
                         Email
                       </p>
                       <p className="text-sm text-muted">Add your verified business email</p>
-                    </div>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <span className="w-9 h-9 bg-white border border-beige/80 flex items-center justify-center shrink-0">
-                      <Clock size={16} className="text-champagne" />
-                    </span>
-                    <div>
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-charcoal mb-1">
-                        Hours
-                      </p>
-                      <p className="text-sm text-muted">Private consultations by appointment</p>
                     </div>
                   </li>
                 </ul>
